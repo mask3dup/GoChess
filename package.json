@@ -1,0 +1,21 @@
+{
+  "name": "chessassist-free-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Account-free ChessAssist API with free chess analysis",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.1.0",
+    "helmet": "^8.1.0",
+    "zod": "^4.1.5"
+  }
+}
